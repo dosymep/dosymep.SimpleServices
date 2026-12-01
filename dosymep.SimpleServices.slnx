@@ -1,10 +1,4 @@
 <Solution>
-    <Folder Name="/samples/">
-        <Project Path="samples/WpfDemoLib/WpfDemoLib.csproj" />
-        <Project Path="samples/WpfUIDemoApp/WpfUIDemoApp.csproj" />
-        <Project Path="samples/XpfDemoApp/XpfDemoApp.csproj" />
-    </Folder>
-    
     <Folder Name="/Solution Items/">
         <File Path=".editorconfig" />
         <File Path="CONTRIBUTING.md" />
@@ -12,6 +6,16 @@
         <File Path="LICENSE.md" />
         <File Path="README.md" />
     </Folder>
+
+    <Folder Name="/samples/">
+        <Project Path="samples/WpfDemoLib/WpfDemoLib.csproj" />
+        <Project Path="samples/WpfUIDemoApp/WpfUIDemoApp.csproj" />
+        <Project Path="samples/XpfDemoApp/XpfDemoApp.csproj" />
+    </Folder>
+    
+    <Project Path="build/Build.csproj">
+        <Build Project="false" />
+    </Project>
     
     <Folder Name="/src/">
         <Project Path="src/dosymep.SimpleServices/dosymep.SimpleServices.csproj" />
