@@ -163,6 +163,7 @@ public static class NinjectExtensions {
 
         kernel.Bind<INotificationService>()
             .To<WpfUINotificationService>()
+            .InSingletonScope()
             .WithPropertyValue(nameof(IAttachableService.AllowAttach), false)
             .WithPropertyValue(nameof(WpfUINotificationService.ApplicationId), applicationId!)
             .WithPropertyValue(nameof(WpfUINotificationService.DefaultAuthor), defaultAuthor!)
