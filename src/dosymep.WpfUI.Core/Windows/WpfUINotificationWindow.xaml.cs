@@ -177,15 +177,18 @@ public partial class WpfUINotificationWindow : INotification {
 
     #region INotification
 
-    Task<bool?> INotification.ShowAsync() {
+    /// <inheritdoc />
+    public Task<bool?> ShowAsync() {
         return ((INotification) this).ShowAsync(5000);
     }
 
-    Task<bool?> INotification.ShowAsync(int millisecond) {
+    /// <inheritdoc />
+    public Task<bool?> ShowAsync(int millisecond) {
         return ((INotification) this).ShowAsync(TimeSpan.FromMilliseconds(millisecond));
     }
 
-    async Task<bool?> INotification.ShowAsync(TimeSpan interval) {
+    /// <inheritdoc />
+    public async Task<bool?> ShowAsync(TimeSpan interval) {
         _tcs = new TaskCompletionSource<bool?>();
 
         DispatcherTimer timer = new() {Interval = interval};
